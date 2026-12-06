@@ -15,7 +15,7 @@
 //                          Compilation                         //
 //////////////////////////////////////////////////////////////////
 
-g++ -O3 -std=c++11 -march=native Main.cpp RadixPartition.cpp -o RadixPartitioning
+g++ -O3 -std=c++11 -march=native Main.cpp RadixPartition.cpp -o RadixPartitioning -Drestrict=__restrict__
 
 //////////////////////////////////////////////////////////////////
 //                        Experimental Setup                    //

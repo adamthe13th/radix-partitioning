@@ -24,12 +24,13 @@
 #ifndef MACROS_H_
 #define MACROS_H_
 
-#define ELEMS 100000000
-#define N_PARTITIONS 16384
+#define ELEMS 60000000
+#define N_PARTITIONS 128
 ////#define WIDTH_64
-#define TOTAL_RUNS 2
+#define TOTAL_RUNS 10
 
 #define UNBUFFERED
+/*
 #define UNBUFFERED_V2
 #define UNBUFFERED_PREFETCHED
 #define UNBUFFERED_4KB_PAGE
@@ -54,7 +55,7 @@
 #define CONTIGUOUS_BUFFERS_256STREAM_PREFETCHED_V2
 
 #define DEBUG_CHECK
-
+*/
 constexpr unsigned int log2partitions() {
 	return (31 - __builtin_clz(N_PARTITIONS)) * (N_PARTITIONS ? 1 : 0);
 }

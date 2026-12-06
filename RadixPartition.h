@@ -26,7 +26,7 @@
 
 #include <iostream>
 #include "Types.h"
-#include "config.h"
+//#include "config.h"
 
 void radix_partition_without_buffers(Tuple* intput, Tuple* output, Index *histogram);
 void radix_partition_without_buffers_v2(Tuple* intput, Tuple* output, Index *histogram);

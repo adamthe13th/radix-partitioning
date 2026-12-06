@@ -119,7 +119,7 @@ int main(int argc, char *argv[]){
 			gettimeofday(&start_time, NULL);
 			radix_partition_without_buffers(input, output, histogram);
 			gettimeofday(&end_time, NULL);
-			cout << time_difference(start_time, end_time) << endl;
+			cout << "Time Difference: " << time_difference(start_time, end_time) << endl;
 			check_partioned_output(output, histogram);
 			cout << endl;
 			free(output);
