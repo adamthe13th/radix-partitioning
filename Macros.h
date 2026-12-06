@@ -25,7 +25,7 @@
 #define MACROS_H_
 
 #define ELEMS 60000000
-#define N_PARTITIONS 128
+#define N_PARTITIONS 256
 ////#define WIDTH_64
 #define TOTAL_RUNS 10
 
